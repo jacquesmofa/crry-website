@@ -1,0 +1,66 @@
+{
+  "site": {
+    "name": "Community Rapid Response Youths",
+    "short": "CRRY",
+    "url": "https://communityrapidresponseyouths.com",
+    "description": "Community Rapid Response Youths trains and mobilises young people to answer real needs: emergency food, check-ins with seniors and community care.",
+    "image": "https://images.pexels.com/photos/12896320/pexels-photo-12896320.jpeg",
+    "imageAlt": "A group of smiling teenagers in a park",
+    "locale": "en_CA"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "title": "Community Rapid Response Youths | Youth Who Respond",
+      "description": "Community Rapid Response Youths trains and mobilises young people to answer real needs: emergency food, check-ins with seniors and community care."
+    },
+    {
+      "path": "/about",
+      "title": "About Us | Community Rapid Response Youths",
+      "description": "Why we exist and how we operate: a youth-led organisation that prepares young people to respond quickly and safely when their neighbours need help.",
+      "image": "https://images.pexels.com/photos/13908963/pexels-photo-13908963.jpeg",
+      "imageAlt": "A large group of young people"
+    },
+    {
+      "path": "/what-we-do",
+      "title": "What We Do | Food, Check-ins, Training | CRRY",
+      "description": "Four response streams: emergency food, check-ins with seniors, first aid and leadership training for youth, and community care like clean-ups and drives.",
+      "image": "https://images.pexels.com/photos/7156163/pexels-photo-7156163.jpeg",
+      "imageAlt": "Young volunteers sorting donations"
+    },
+    {
+      "path": "/food-response",
+      "title": "Emergency Food Response | Community Rapid Response Youths",
+      "description": "Emergency food hampers and doorstep grocery delivery by youth crews, plus links to food banks. How to request food support and how to donate.",
+      "image": "https://images.pexels.com/photos/6591154/pexels-photo-6591154.jpeg",
+      "imageAlt": "Volunteers packing groceries"
+    },
+    {
+      "path": "/join",
+      "title": "Join the Crew | Youth Responders & Volunteers | CRRY",
+      "description": "Become a youth responder (ages 14–24), an adult crew lead, a partner or a donor. Get trained, earn volunteer hours and help your community.",
+      "image": "https://images.pexels.com/photos/6565994/pexels-photo-6565994.jpeg",
+      "imageAlt": "Young volunteers in red shirts"
+    },
+    {
+      "path": "/get-help",
+      "title": "Get Help Now | Community Rapid Response Youths",
+      "description": "Emergency and 24/7 support lines: 911, 2-1-1 community services, 9-8-8 crisis line and Kids Help Phone, plus how to request emergency food."
+    },
+    {
+      "path": "/gallery",
+      "title": "Gallery | Community Rapid Response Youths",
+      "description": "Food runs, training days and community care: photos of youth responders at work in their neighbourhoods with Community Rapid Response Youths."
+    },
+    {
+      "path": "/contact",
+      "title": "Contact | Community Rapid Response Youths",
+      "description": "Contact Community Rapid Response Youths about food support, joining the crew as a youth responder, partnerships, donations or media requests."
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy Policy | Community Rapid Response Youths",
+      "description": "How Community Rapid Response Youths handles the details you send through this website, including consent for youth under 18, and your choices."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "label": "About",
+      "to": "/about"
+    },
+    {
+      "label": "What we do",
+      "to": "/what-we-do"
+    },
+    {
+      "label": "Food response",
+      "to": "/food-response"
+    },
+    {
+      "label": "Gallery",
+      "to": "/gallery"
+    },
+    {
+      "label": "Contact",
+      "to": "/contact"
+    }
+  ],
+  "cta": {
+    "label": "Join the crew",
+    "to": "/join"
+  },
+  "help": {
+    "label": "Get help",
+    "to": "/get-help"
+  }
+}

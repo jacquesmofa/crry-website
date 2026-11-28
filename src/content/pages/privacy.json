@@ -1,0 +1,25 @@
+{
+  "hero": {
+    "title": "Privacy policy"
+  },
+  "updated": "2026-11-28",
+  "updatedLabel": "Last updated:",
+  "sections": [
+    {
+      "heading": "What we collect",
+      "text": "When you send a form on this website we receive what you type in (for example your name, contact details and message). We use it only to reply to you and to organise the help or volunteering you asked about."
+    },
+    {
+      "heading": "Young people",
+      "text": "If you are under 18 and want to join as a youth responder, we will also ask for a parent or guardian's consent before you take part in any activity."
+    },
+    {
+      "heading": "What we do not do",
+      "text": "We never sell or share your details with advertisers, and this website uses no tracking or advertising cookies."
+    },
+    {
+      "heading": "Your choices",
+      "text": "You can ask us at any time to see, correct or delete what you sent us. Use the details on our Contact page."
+    }
+  ]
+}

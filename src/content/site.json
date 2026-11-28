@@ -1,0 +1,44 @@
+{
+  "name": "Community Rapid Response Youths",
+  "short": "CRRY",
+  "tagline": "Young people who show up fast when their community needs them",
+  "contact": {
+    "email": "",
+    "phone": "",
+    "address": "",
+    "mapUrl": "",
+    "hours": ""
+  },
+  "socials": [
+    {
+      "label": "Instagram",
+      "url": "",
+      "icon": "ri-instagram-line"
+    },
+    {
+      "label": "TikTok",
+      "url": "",
+      "icon": "ri-tiktok-fill"
+    },
+    {
+      "label": "Facebook",
+      "url": "",
+      "icon": "ri-facebook-fill"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "",
+      "icon": "ri-linkedin-fill"
+    }
+  ],
+  "forms": {
+    "web3formsKey": ""
+  },
+  "donate": {
+    "heading": "Fuel the response",
+    "text": "Gifts buy groceries for emergency hampers, transit for youth responders, first-aid kits and training.",
+    "link": "",
+    "linkLabel": "Donate online",
+    "fallback": "Online giving is being set up. To give food, supplies or funds now, contact us."
+  }
+}

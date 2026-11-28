@@ -1,0 +1,60 @@
+{
+  "hero": {
+    "label": "Join the crew",
+    "title": "Get trained. Get going.",
+    "text": "Youth responders, adult leads, partners and donors: every response needs a full crew.",
+    "image": "https://images.pexels.com/photos/6565994/pexels-photo-6565994.jpeg",
+    "imageAlt": "Three young volunteers in red shirts looking at the camera"
+  },
+  "paths": [
+    {
+      "code": "A",
+      "icon": "ri-flashlight-line",
+      "title": "Youth responder",
+      "who": "Ages 14–24",
+      "text": "Get trained in first aid and safe volunteering, then join food runs, check-ins and community care. Earn volunteer hours along the way."
+    },
+    {
+      "code": "B",
+      "icon": "ri-shield-user-line",
+      "title": "Adult lead",
+      "who": "18+ with a clear police check",
+      "text": "Lead a crew, drive deliveries or mentor youth in your field."
+    },
+    {
+      "code": "C",
+      "icon": "ri-building-2-line",
+      "title": "Partner",
+      "who": "Schools, agencies, businesses, faith groups",
+      "text": "Refer families, host a pantry day, sponsor training or bring us in when your community needs hands."
+    },
+    {
+      "code": "D",
+      "icon": "ri-hand-coin-line",
+      "title": "Donor",
+      "who": "Anyone",
+      "text": "Food, supplies and funds keep the hampers full and the crews moving."
+    }
+  ],
+  "form": {
+    "heading": "Sign up",
+    "text": "Tell us who you are and how you'd like to help. We'll get back to you with next steps.",
+    "interestLabel": "I want to join as",
+    "interests": [
+      "Youth responder",
+      "Adult lead",
+      "Partner",
+      "Donor",
+      "Something else"
+    ],
+    "name": "Your name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "message": "Tell us about yourself",
+    "send": "Send",
+    "sending": "Sending…",
+    "sent": "You're on the list. We'll be in touch soon.",
+    "sentEmailApp": "Your email app has opened with your message. Press send there to finish.",
+    "unavailable": "Online sign-up opens very soon. Check back shortly or follow us on social media."
+  }
+}

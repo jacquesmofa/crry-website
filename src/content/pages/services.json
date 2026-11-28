@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "label": "What we do",
+    "title": "Ready for the call.",
+    "text": "Four response streams, one crew. Here's what each looks like on the ground.",
+    "image": "https://images.pexels.com/photos/7156163/pexels-photo-7156163.jpeg",
+    "imageAlt": "Young volunteers sorting donated food and clothing into boxes"
+  },
+  "items": [
+    {
+      "id": "food-response",
+      "code": "RR-01",
+      "title": "Food response",
+      "text": "Emergency food hampers and grocery drop-offs for households who can't wait for the next food bank day.",
+      "points": [
+        "Emergency hampers packed by youth crews",
+        "Grocery drop-offs for seniors and people with limited mobility",
+        "Food drives in schools and neighbourhoods",
+        "Referrals to food banks and meal programmes nearby"
+      ],
+      "image": "https://images.pexels.com/photos/7156162/pexels-photo-7156162.jpeg",
+      "imageAlt": "A smiling young volunteer wearing a lanyard",
+      "link": "/food-response"
+    },
+    {
+      "id": "check-ins",
+      "code": "RR-02",
+      "title": "Check-ins",
+      "text": "Friendly visits and phone calls for seniors and neighbours living alone, especially in winter and heat waves.",
+      "points": [
+        "Wellness calls and doorstep visits",
+        "Help with small errands and groceries",
+        "Extra rounds during cold snaps and heat waves",
+        "Connection to services when more help is needed"
+      ],
+      "image": "https://images.pexels.com/photos/7551587/pexels-photo-7551587.jpeg",
+      "imageAlt": "A young volunteer bringing a crate of fresh vegetables to an older man at home"
+    },
+    {
+      "id": "ready-youth",
+      "code": "RR-03",
+      "title": "Ready youth",
+      "text": "Training that turns good intentions into real skills, and real skills into leadership.",
+      "points": [
+        "First aid and emergency preparedness",
+        "Safe volunteering and boundaries",
+        "Leadership, communication and teamwork",
+        "Mentoring from adults in health, safety and community work"
+      ],
+      "image": "https://images.pexels.com/photos/34082713/pexels-photo-34082713.jpeg",
+      "imageAlt": "Young people practising CPR on training mannequins with an instructor"
+    },
+    {
+      "id": "community-care",
+      "code": "RR-04",
+      "title": "Community care",
+      "text": "Hands on deck for the places we share.",
+      "points": [
+        "Neighbourhood and park clean-ups",
+        "Seasonal drives: winter coats, school supplies, holiday hampers",
+        "Volunteer crews for community events",
+        "Sport and recreation that keep youth connected"
+      ],
+      "image": "https://images.pexels.com/photos/36660394/pexels-photo-36660394.jpeg",
+      "imageAlt": "Young men playing basketball on an outdoor court"
+    }
+  ]
+}

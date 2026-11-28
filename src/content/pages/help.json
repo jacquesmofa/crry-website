@@ -1,0 +1,42 @@
+{
+  "hero": {
+    "label": "Get help",
+    "title": "Help, right now.",
+    "text": "If someone is in danger, call 911 first. For everything else, these free services answer 24/7, and you can ask us for food support."
+  },
+  "lines": [
+    {
+      "number": "911",
+      "title": "Emergency",
+      "text": "Police, fire or ambulance, when someone is in danger or needs urgent medical help.",
+      "href": "tel:911"
+    },
+    {
+      "number": "2-1-1",
+      "title": "Community services",
+      "text": "Free and confidential, 24/7: food banks, housing, mental health, newcomer services and more. Call or text 2-1-1, or visit 211.ca.",
+      "href": "tel:211"
+    },
+    {
+      "number": "9-8-8",
+      "title": "Suicide crisis helpline",
+      "text": "Call or text 9-8-8 any time if you or someone you know is thinking about suicide.",
+      "href": "tel:988"
+    },
+    {
+      "number": "1-800-668-6868",
+      "title": "Kids Help Phone",
+      "text": "For young people: call 1-800-668-6868 or text CONNECT to 686868, 24/7.",
+      "href": "tel:18006686868"
+    }
+  ],
+  "food": {
+    "heading": "Need food?",
+    "text": "Request emergency food support from our crews.",
+    "cta": {
+      "label": "Request food support",
+      "to": "/food-response#request"
+    }
+  },
+  "note": "Community Rapid Response Youths is not an emergency service. For emergencies always call 911."
+}

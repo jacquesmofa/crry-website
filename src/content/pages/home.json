@@ -1,0 +1,126 @@
+{
+  "hero": {
+    "status": "On call for our community",
+    "title": "When it matters, youth respond.",
+    "text": "Community Rapid Response Youths trains and mobilises young people to answer real needs in their neighbourhoods: emergency food, check-ins with seniors, clean-ups, and support when things go wrong.",
+    "image": "https://images.pexels.com/photos/12896320/pexels-photo-12896320.jpeg",
+    "imageAlt": "A group of smiling Black teenagers standing together in a park",
+    "primary": {
+      "label": "Join the crew",
+      "to": "/join"
+    },
+    "secondary": {
+      "label": "I need help",
+      "to": "/get-help"
+    }
+  },
+  "marquee": [
+    "Respond",
+    "Deliver",
+    "Check in",
+    "Clean up",
+    "Lead",
+    "Repeat"
+  ],
+  "mission": {
+    "label": "Mission",
+    "text": "We believe young people are not a problem to be solved: they are the response. Give them training, trust and a team, and they show up for their community faster than anyone."
+  },
+  "streams": {
+    "label": "Response streams",
+    "heading": "Four ways we answer the call",
+    "items": [
+      {
+        "code": "RR-01",
+        "icon": "ri-shopping-basket-2-line",
+        "title": "Food response",
+        "text": "Emergency food hampers and grocery drop-offs for households who can't wait.",
+        "to": "/food-response"
+      },
+      {
+        "code": "RR-02",
+        "icon": "ri-heart-pulse-line",
+        "title": "Check-ins",
+        "text": "Friendly visits and calls to seniors and neighbours living alone.",
+        "to": "/what-we-do#check-ins"
+      },
+      {
+        "code": "RR-03",
+        "icon": "ri-first-aid-kit-line",
+        "title": "Ready youth",
+        "text": "First aid, safety and leadership training so young people know what to do.",
+        "to": "/what-we-do#ready-youth"
+      },
+      {
+        "code": "RR-04",
+        "icon": "ri-recycle-line",
+        "title": "Community care",
+        "text": "Clean-ups, seasonal drives and hands on deck for local events.",
+        "to": "/what-we-do#community-care"
+      }
+    ]
+  },
+  "how": {
+    "label": "How a response works",
+    "heading": "From call to doorstep",
+    "steps": [
+      {
+        "title": "A need comes in",
+        "text": "A family, a senior, a school or a partner tells us what's needed."
+      },
+      {
+        "title": "The crew is briefed",
+        "text": "Trained youth responders are matched to the task, always with an adult lead."
+      },
+      {
+        "title": "We show up",
+        "text": "Food is packed and delivered, a visit is made, a space is cleaned."
+      },
+      {
+        "title": "We follow up",
+        "text": "We check back, connect people to longer-term services and learn from every call."
+      }
+    ]
+  },
+  "food": {
+    "label": "Food response",
+    "heading": "No household should wait days for food.",
+    "text": "Our crews pack emergency hampers and carry groceries to the door for families, seniors and anyone in a tight spot.",
+    "image": "https://images.pexels.com/photos/6647017/pexels-photo-6647017.jpeg",
+    "imageAlt": "Young volunteers loading food boxes into the back of a van",
+    "cta": {
+      "label": "How food response works",
+      "to": "/food-response"
+    }
+  },
+  "youth": {
+    "label": "For young people",
+    "heading": "Your first job could be saving someone's week.",
+    "text": "Join as a youth responder: get trained, build real experience, earn volunteer hours and lead with people your age.",
+    "points": [
+      "First aid and safety training",
+      "Volunteer hours for school",
+      "Leadership and teamwork",
+      "A crew that has your back"
+    ],
+    "image": "https://images.pexels.com/photos/12896326/pexels-photo-12896326.jpeg",
+    "imageAlt": "Four teenagers laughing with arms around each other outdoors",
+    "cta": {
+      "label": "Become a responder",
+      "to": "/join"
+    }
+  },
+  "gallery": {
+    "label": "Field notes",
+    "heading": "The crew at work",
+    "link": "See the gallery"
+  },
+  "help": {
+    "heading": "Need help right now?",
+    "text": "For emergencies call 911. For food, housing, mental health and other services, call or text 2-1-1 any time.",
+    "cta": {
+      "label": "Get help",
+      "to": "/get-help"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "hero": {
+    "label": "Food response",
+    "title": "Food that can't wait.",
+    "text": "When the cupboard is empty tonight, a referral for next week isn't enough. Our youth crews pack and deliver emergency food so families and seniors can get through.",
+    "image": "https://images.pexels.com/photos/6591154/pexels-photo-6591154.jpeg",
+    "imageAlt": "Young volunteers packing fresh produce and groceries into boxes"
+  },
+  "offer": {
+    "label": "What we provide",
+    "items": [
+      {
+        "icon": "ri-archive-2-line",
+        "title": "Emergency hampers",
+        "text": "A box of staples, fresh food where possible, and basic household items."
+      },
+      {
+        "icon": "ri-truck-line",
+        "title": "Doorstep delivery",
+        "text": "For seniors, people with disabilities, and families without transport."
+      },
+      {
+        "icon": "ri-community-line",
+        "title": "Pop-up pantry days",
+        "text": "Community food tables run by our crews with local partners."
+      },
+      {
+        "icon": "ri-route-line",
+        "title": "Connections",
+        "text": "A warm handoff to food banks, meal programmes and other support near you."
+      }
+    ]
+  },
+  "request": {
+    "heading": "Request food support",
+    "text": "Tell us what you need and how to reach you. If you need food today and can't reach us, call or text 2-1-1 to find the nearest food bank or meal programme.",
+    "steps": [
+      "Send a request (or ask someone to send it for you)",
+      "We confirm what you need and when we can come",
+      "A crew delivers, or we connect you with the closest food bank"
+    ]
+  },
+  "give": {
+    "heading": "Stock the hampers",
+    "items": [
+      "Canned protein: beans, fish, chicken",
+      "Rice, pasta, oats and cereal",
+      "Cooking oil, spices and baby food",
+      "Toiletries and menstrual products"
+    ],
+    "text": "Contact us to arrange a drop-off or a food drive at your school, workplace or place of worship."
+  },
+  "photos": [
+    {
+      "src": "https://images.pexels.com/photos/34455714/pexels-photo-34455714.jpeg",
+      "alt": "Young volunteers handing out food packs"
+    },
+    {
+      "src": "https://images.pexels.com/photos/6647017/pexels-photo-6647017.jpeg",
+      "alt": "Volunteers loading boxes into a van"
+    },
+    {
+      "src": "https://images.pexels.com/photos/6591154/pexels-photo-6591154.jpeg",
+      "alt": "Volunteers packing produce"
+    }
+  ]
+}

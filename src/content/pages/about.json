@@ -1,0 +1,45 @@
+{
+  "hero": {
+    "label": "About us",
+    "title": "Young people are the response.",
+    "text": "Community Rapid Response Youths is a youth-led community organisation. We prepare young people to step up for their neighbours, and we put that energy to work where it's needed most.",
+    "image": "https://images.pexels.com/photos/13908963/pexels-photo-13908963.jpeg",
+    "imageAlt": "A large group of young people smiling together"
+  },
+  "story": {
+    "heading": "Why we exist",
+    "paragraphs": [
+      "When a family runs out of food, when a senior hasn't been checked on, when a street needs clearing after a storm, help is often slow to arrive. Meanwhile, young people with time, energy and a strong sense of fairness are told to wait their turn.",
+      "We bring the two together. We train youth to respond quickly and safely, pair them with experienced adults, and send them where they can make a real difference. The community gets help sooner, and young people become leaders."
+    ]
+  },
+  "values": {
+    "heading": "How we operate",
+    "items": [
+      {
+        "code": "01",
+        "title": "Speed with care",
+        "text": "Fast matters, but dignity matters more. We respond quickly and treat everyone with respect."
+      },
+      {
+        "code": "02",
+        "title": "Youth lead, adults back",
+        "text": "Young people run the response; trained adults are always there for safety and support."
+      },
+      {
+        "code": "03",
+        "title": "Safety first",
+        "text": "Every responder is trained before going out. We know our limits and call professionals when needed."
+      },
+      {
+        "code": "04",
+        "title": "Close the loop",
+        "text": "We follow up, connect people to longer-term help and learn from every call."
+      }
+    ]
+  },
+  "team": {
+    "heading": "Our team",
+    "text": "Our youth responders, adult leads and board will be introduced here soon."
+  }
+}
