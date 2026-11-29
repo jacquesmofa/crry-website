@@ -37,3 +37,8 @@ The site publishes to: **https://communityrapidresponseyouths.com/**.
 - **Pages CMS** (no GitHub needed for invited editors): app.pagescms.org → sign in with GitHub → choose `crry-website`. Invite an editor by email from **Settings → Collaborators**.
 - **Sveltia**: https://communityrapidresponseyouths.com/admin/ → **Sign In Using Access Token** (a fine-grained GitHub token for this repository, Contents: Read and write).
 - Every save republishes the site in about 2 minutes. A save that breaks a page fails the build and the live site stays as it was.
+
+## Domain connection (29 Nov 2026)
+The .com and .online were bought on their own, so HostGator had parked them on an "under construction" page (address 208.91.197.15). In the HostGator portal (Domains > the domain > Advanced Tools > Advanced DNS Records) the `@` and `www` A records of both domains now point at the hosting server, 198.57.243.38 (gator3095). First live publish verified the same day.
+
+For a new domain bought on its own: portal > Domains > the domain > "Not connected to any services" > **Connect**, pick the hosting plan. That does the same thing in one click.
