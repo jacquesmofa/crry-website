@@ -14,6 +14,7 @@ Youth-led community organisation: young people trained to respond to local needs
 - Done means: `npm ci && npm run build` passes, desktop and mobile checked, alt text, AA contrast, page titles/descriptions, compressed images.
 - Push to `main` only after the build passes and the change is verified (pushing deploys). Never commit secrets.
 - Report to Jacques in plain language with the live link; click-by-click steps for anything he must do.
+- Commits and pull requests: author is Jacques Mofa <245858745+jacquesmofa@users.noreply.github.com>. No co-author, session or tool attribution lines in commit messages or pull request descriptions (owner decision, 28 Nov 2026).
 
 ## Stack (built from scratch 28 Nov 2026, studio engine)
 - Vite 8 + React 19 + TypeScript + Tailwind 3 + React Router 7. Fonts self-hosted (@fontsource), icons Remix Icon bundled from npm.
