@@ -71,7 +71,7 @@ function Streams() {
           <Label>{s.label}</Label>
           <h2 className="mt-5 max-w-3xl text-[clamp(2.2rem,4.6vw,3.8rem)]">{s.heading}</h2>
         </div>
-        <ul className="mt-12 grid gap-5 md:grid-cols-2">
+        <ul className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {s.items.map((it, i) => (
             <li key={it.code} data-reveal data-reveal-delay={String((i % 2) + 1)}>
               <Link to={it.to} className="hud group flex h-full flex-col rounded-3xl border border-rule bg-paper p-8 text-radio transition-colors hover:bg-graphite md:p-10">

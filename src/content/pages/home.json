@@ -28,35 +28,70 @@
   },
   "streams": {
     "label": "Response streams",
-    "heading": "Four ways we answer the call",
+    "heading": "Nine ways we answer the call",
     "items": [
       {
         "code": "RR-01",
         "icon": "ri-shopping-basket-2-line",
-        "title": "Food response",
+        "title": "Rapid Plate",
         "text": "Emergency food hampers and grocery drop-offs for households who can't wait.",
         "to": "/food-response"
       },
       {
         "code": "RR-02",
         "icon": "ri-heart-pulse-line",
-        "title": "Check-ins",
+        "title": "Senior Link Check-ins",
         "text": "Friendly visits and calls to seniors and neighbours living alone.",
-        "to": "/what-we-do#check-ins"
+        "to": "/what-we-do#senior-link"
       },
       {
         "code": "RR-03",
         "icon": "ri-first-aid-kit-line",
-        "title": "Ready youth",
-        "text": "First aid, safety and leadership training so young people know what to do.",
+        "title": "Ready Youth",
+        "text": "First aid, safety and emergency skills so young people know what to do.",
         "to": "/what-we-do#ready-youth"
       },
       {
         "code": "RR-04",
+        "icon": "ri-team-line",
+        "title": "Responder Corps",
+        "text": "Leadership training for young people who run real responses.",
+        "to": "/what-we-do#responder-corps"
+      },
+      {
+        "code": "RR-05",
         "icon": "ri-recycle-line",
-        "title": "Community care",
+        "title": "Community Care Crew",
         "text": "Clean-ups, seasonal drives and hands on deck for local events.",
-        "to": "/what-we-do#community-care"
+        "to": "/what-we-do#community-care-crew"
+      },
+      {
+        "code": "RR-06",
+        "icon": "ri-women-line",
+        "title": "Signal Sisters",
+        "text": "Confidence, careers and leadership for young women.",
+        "to": "/what-we-do#signal-sisters"
+      },
+      {
+        "code": "RR-07",
+        "icon": "ri-mental-health-line",
+        "title": "Mind Check",
+        "text": "Peer support and stress skills for young responders.",
+        "to": "/what-we-do#mind-check"
+      },
+      {
+        "code": "RR-08",
+        "icon": "ri-music-2-line",
+        "title": "Block Frequency Nights",
+        "text": "Music, food and culture nights on the block.",
+        "to": "/what-we-do#block-frequency-nights"
+      },
+      {
+        "code": "RR-09",
+        "icon": "ri-radio-line",
+        "title": "Two-Way Radio",
+        "text": "Youth and seniors swapping tech skills and life stories.",
+        "to": "/what-we-do#two-way-radio"
       }
     ]
   },
@@ -83,7 +118,7 @@
     ]
   },
   "food": {
-    "label": "Food response",
+    "label": "Rapid Plate",
     "heading": "No household should wait days for food.",
     "text": "Our crews pack emergency hampers and carry groceries to the door for families, seniors and anyone in a tight spot.",
     "image": "https://images.pexels.com/photos/6647017/pexels-photo-6647017.jpeg",

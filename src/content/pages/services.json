@@ -2,15 +2,15 @@
   "hero": {
     "label": "What we do",
     "title": "Ready for the call.",
-    "text": "Four response streams, one crew. Here's what each looks like on the ground.",
+    "text": "Nine response streams, one crew. Here's what each looks like on the ground.",
     "image": "https://images.pexels.com/photos/7156163/pexels-photo-7156163.jpeg",
     "imageAlt": "Young volunteers sorting donated food and clothing into boxes"
   },
   "items": [
     {
-      "id": "food-response",
+      "id": "rapid-plate",
       "code": "RR-01",
-      "title": "Food response",
+      "title": "Rapid Plate",
       "text": "Emergency food hampers and grocery drop-offs for households who can't wait for the next food bank day.",
       "points": [
         "Emergency hampers packed by youth crews",
@@ -23,9 +23,9 @@
       "link": "/food-response"
     },
     {
-      "id": "check-ins",
+      "id": "senior-link",
       "code": "RR-02",
-      "title": "Check-ins",
+      "title": "Senior Link Check-ins",
       "text": "Friendly visits and phone calls for seniors and neighbours living alone, especially in winter and heat waves.",
       "points": [
         "Wellness calls and doorstep visits",
@@ -39,7 +39,7 @@
     {
       "id": "ready-youth",
       "code": "RR-03",
-      "title": "Ready youth",
+      "title": "Ready Youth",
       "text": "Training that turns good intentions into real skills, and real skills into leadership.",
       "points": [
         "First aid and emergency preparedness",
@@ -51,9 +51,23 @@
       "imageAlt": "Young people practising CPR on training mannequins with an instructor"
     },
     {
-      "id": "community-care",
+      "id": "responder-corps",
       "code": "RR-04",
-      "title": "Community care",
+      "title": "Responder Corps",
+      "text": "Our leadership track: young people learn to plan, lead and run real community responses, with adult mentors behind them.",
+      "points": [
+        "Crew leader training for ages 15 to 24",
+        "Planning and running a response from start to finish",
+        "Public speaking, teamwork and conflict skills",
+        "Volunteer hours and references for school and work"
+      ],
+      "image": "https://images.pexels.com/photos/14896273/pexels-photo-14896273.jpeg",
+      "imageAlt": "Young people's hands joined together in a star shape"
+    },
+    {
+      "id": "community-care-crew",
+      "code": "RR-05",
+      "title": "Community Care Crew",
       "text": "Hands on deck for the places we share.",
       "points": [
         "Neighbourhood and park clean-ups",
@@ -63,6 +77,62 @@
       ],
       "image": "https://images.pexels.com/photos/36660394/pexels-photo-36660394.jpeg",
       "imageAlt": "Young men playing basketball on an outdoor court"
+    },
+    {
+      "id": "signal-sisters",
+      "code": "RR-06",
+      "title": "Signal Sisters",
+      "text": "A space for young women to lead: confidence, careers and a crew of sisters who have each other's backs.",
+      "points": [
+        "Leadership circles for young women",
+        "Careers in health, safety, tech and trades",
+        "Safety and self-advocacy workshops",
+        "Mentors who have walked the path"
+      ],
+      "image": "https://images.pexels.com/photos/3810753/pexels-photo-3810753.jpeg",
+      "imageAlt": "A group of young women brainstorming ideas together around a table"
+    },
+    {
+      "id": "mind-check",
+      "code": "RR-07",
+      "title": "Mind Check",
+      "text": "Responders need support too. Peer circles and skills to handle stress, pressure and hard days.",
+      "points": [
+        "Peer support circles led by trained facilitators",
+        "Stress, sleep and burnout skills",
+        "Debriefs after tough responses",
+        "Quick links to youth counselling and crisis lines"
+      ],
+      "image": "https://images.pexels.com/photos/5710922/pexels-photo-5710922.jpeg",
+      "imageAlt": "Young adults sitting in a circle of chairs during a group conversation"
+    },
+    {
+      "id": "block-frequency-nights",
+      "code": "RR-08",
+      "title": "Block Frequency Nights",
+      "text": "Music, food and culture on the block: nights where neighbours meet, youth perform and the whole community tunes in.",
+      "points": [
+        "Youth DJs, performers and open mic",
+        "Food from the cultures of our neighbourhood",
+        "Info tables from local services",
+        "Free, family-friendly and alcohol-free"
+      ],
+      "image": "https://images.pexels.com/photos/16934845/pexels-photo-16934845.jpeg",
+      "imageAlt": "Neighbours chatting together at a lively outdoor community gathering"
+    },
+    {
+      "id": "two-way-radio",
+      "code": "RR-09",
+      "title": "Two-Way Radio",
+      "text": "Youth and seniors swapping what they know: phones and tech one way, stories and life skills the other.",
+      "points": [
+        "Youth help seniors with phones, apps and video calls",
+        "Seniors share stories, recipes and life lessons",
+        "Weekly sessions at community spaces",
+        "Friendships that last beyond the programme"
+      ],
+      "image": "https://images.pexels.com/photos/7983559/pexels-photo-7983559.jpeg",
+      "imageAlt": "Older adults learning to use laptops together in a bright class"
     }
   ]
 }

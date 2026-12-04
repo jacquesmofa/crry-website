@@ -16,3 +16,6 @@ Everything on the site that still needs the client's real information. Nothing b
 
 ## Stock photos used (Pexels, free licence)
 Search the content files for `images.pexels.com` to find each one. Replace them in the editor (Pages CMS or /admin): pick the photo field, upload the real photo, save.
+
+## Programs (3 Dec 2026)
+Nine response streams, named in CRRY's own style (see the studio's "Program names by organization" doc): Rapid Plate (was Food response), Senior Link Check-ins (was Check-ins), Ready Youth, Responder Corps, Community Care Crew (was Community care), Signal Sisters, Mind Check, Block Frequency Nights, Two-Way Radio. The new streams describe what CRRY will offer: confirm leads and schedules with the organisation before promoting dates.
