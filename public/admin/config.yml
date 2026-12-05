@@ -1103,7 +1103,7 @@ collections:
               - name: "none"
                 label: "None"
                 required: false
-                widget: "text"
+                widget: "string"
           - name: "form"
             label: "Form"
             required: false

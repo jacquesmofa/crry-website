@@ -29,12 +29,14 @@ export default function About() {
           </ul>
         </div>
       </section>
-      <section className="bg-white py-20">
+      {a.team.text && (
+<section className="bg-white py-20">
         <div className="wrap max-w-3xl text-center" data-reveal>
           <h2 className="text-4xl">{a.team.heading}</h2>
-          <p className="mt-4 text-lg text-steel">{a.team.text}</p>
+          {a.team.text && <p className="mt-4 text-lg text-steel">{a.team.text}</p>}
         </div>
       </section>
+)}
     </>
   );
 }

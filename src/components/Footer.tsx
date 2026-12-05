@@ -46,7 +46,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="wrap flex flex-col gap-2 py-5 font-mono text-[0.7rem] text-white/45 md:flex-row md:justify-between">
           <p>© {new Date().getFullYear()} {site.name}</p>
-          <p>{footer.note}</p>
+          {footer.note && <p>{footer.note}</p>}
         </div>
       </div>
     </footer>

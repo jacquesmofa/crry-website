@@ -184,7 +184,7 @@ function Strip() {
           </li>
         ))}
       </ul>
-      <p className="wrap mt-2 font-mono text-[0.7rem] text-steel">{gallery.note}</p>
+      {gallery.note && <p className="wrap mt-2 font-mono text-[0.7rem] text-steel">{gallery.note}</p>}
     </section>
   );
 }

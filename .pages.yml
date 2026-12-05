@@ -854,7 +854,7 @@ content:
             type: "string"
           - name: "none"
             label: "None"
-            type: "text"
+            type: "string"
       - name: "form"
         label: "Form"
         type: "object"
