@@ -3,8 +3,8 @@
     "label": "What we do",
     "title": "Ready for the call.",
     "text": "Nine response streams, one crew. Here's what each looks like on the ground.",
-    "image": "https://images.pexels.com/photos/7156163/pexels-photo-7156163.jpeg",
-    "imageAlt": "Young volunteers sorting donated food and clothing into boxes"
+    "image": "https://images.pexels.com/photos/6647117/pexels-photo-6647117.jpeg",
+    "imageAlt": "Black volunteers sorting groceries at a food bank"
   },
   "items": [
     {
@@ -18,8 +18,8 @@
         "Food drives in schools and neighbourhoods",
         "Referrals to food banks and meal programmes nearby"
       ],
-      "image": "https://images.pexels.com/photos/7156162/pexels-photo-7156162.jpeg",
-      "imageAlt": "A smiling young volunteer wearing a lanyard",
+      "image": "https://images.pexels.com/photos/6591439/pexels-photo-6591439.jpeg",
+      "imageAlt": "A smiling Black volunteer",
       "link": "/food-response"
     },
     {
@@ -33,8 +33,8 @@
         "Extra rounds during cold snaps and heat waves",
         "Connection to services when more help is needed"
       ],
-      "image": "https://images.pexels.com/photos/7551587/pexels-photo-7551587.jpeg",
-      "imageAlt": "A young volunteer bringing a crate of fresh vegetables to an older man at home"
+      "image": "https://images.pexels.com/photos/17059938/pexels-photo-17059938.jpeg",
+      "imageAlt": "A caregiver spending time with a Black senior"
     },
     {
       "id": "ready-youth",
@@ -47,8 +47,8 @@
         "Leadership, communication and teamwork",
         "Mentoring from adults in health, safety and community work"
       ],
-      "image": "https://images.pexels.com/photos/34082713/pexels-photo-34082713.jpeg",
-      "imageAlt": "Young people practising CPR on training mannequins with an instructor"
+      "image": "https://images.pexels.com/photos/34912731/pexels-photo-34912731.jpeg",
+      "imageAlt": "A first-aid trainer teaching CPR"
     },
     {
       "id": "responder-corps",
@@ -103,8 +103,8 @@
         "Debriefs after tough responses",
         "Quick links to youth counselling and crisis lines"
       ],
-      "image": "https://images.pexels.com/photos/5710922/pexels-photo-5710922.jpeg",
-      "imageAlt": "Young adults sitting in a circle of chairs during a group conversation"
+      "image": "https://images.pexels.com/photos/28002642/pexels-photo-28002642.jpeg",
+      "imageAlt": "Black community members sharing in a support circle"
     },
     {
       "id": "block-frequency-nights",
@@ -131,8 +131,8 @@
         "Weekly sessions at community spaces",
         "Friendships that last beyond the programme"
       ],
-      "image": "https://images.pexels.com/photos/7983559/pexels-photo-7983559.jpeg",
-      "imageAlt": "Older adults learning to use laptops together in a bright class"
+      "image": "https://images.pexels.com/photos/7551644/pexels-photo-7551644.jpeg",
+      "imageAlt": "A Black senior learning to use a computer"
     }
   ]
 }
