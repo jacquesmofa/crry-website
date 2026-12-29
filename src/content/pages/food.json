@@ -3,7 +3,7 @@
     "label": "Rapid Plate",
     "title": "Food that can't wait.",
     "text": "When the cupboard is empty tonight, a referral for next week isn't enough. Our youth crews pack and deliver emergency food so families and seniors can get through.",
-    "image": "https://images.pexels.com/photos/6995212/pexels-photo-6995212.jpeg",
+    "image": "/media/photos/stock-6995212.webp",
     "imageAlt": "Black volunteers sorting groceries at a food bank"
   },
   "offer": {
@@ -52,15 +52,15 @@
   },
   "photos": [
     {
-      "src": "https://images.pexels.com/photos/34455714/pexels-photo-34455714.jpeg",
+      "src": "/media/photos/stock-34455714.webp",
       "alt": "Young volunteers handing out food packs"
     },
     {
-      "src": "https://images.pexels.com/photos/6647017/pexels-photo-6647017.jpeg",
+      "src": "/media/photos/stock-6647017.webp",
       "alt": "Black volunteers sorting groceries at a food bank"
     },
     {
-      "src": "https://images.pexels.com/photos/6995212/pexels-photo-6995212.jpeg",
+      "src": "/media/photos/stock-6995212.webp",
       "alt": "Black volunteers sorting groceries at a food bank"
     }
   ]
